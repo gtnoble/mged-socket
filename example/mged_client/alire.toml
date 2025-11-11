@@ -1,0 +1,16 @@
+name = "mged_client_example"
+description = "Interactive and batch MGED socket client example"
+version = "0.1.0-dev"
+
+authors = ["Garret Noble"]
+maintainers = ["Garret Noble <garretnoble@gmail.com>"]
+maintainers-logins = ["gtnoble"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+[[depends-on]]
+mged_socket = "*"
+
+[[pins]]
+mged_socket = { path = "../.." }
